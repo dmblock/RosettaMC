@@ -1,19 +1,16 @@
 {
   "name": "rosettamc",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "UnifyJS transpiler — write once, run on LSE and MC-JS",
   "type": "module",
   "bin": {
-    "rosettamc": ".dist/rosettamc.js"
+    "rosettamc": "bin/rosettamc.js"
   },
   "files": [
     "bin",
     "dist",
     "src/types"
   ],
-  "scripts": {
-    "start": "node bin/rosettamc"
-  },
   "dependencies": {
     "commander": "^12.1.0",
     "rolldown": "^1.1.0"
